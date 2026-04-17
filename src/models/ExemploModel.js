@@ -12,6 +12,8 @@ export default class ExemploModel {
         return prisma.exemplo.create({
             data: {
                 nome: this.nome,
+                foto: this.foto,
+                documento: this.documento,
             },
         });
     }
